@@ -3,50 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEXUS TV - VIDEO MAKER | Official</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.10/dist/umd/ffmpeg.min.js"></script>
+<title>NEXUS TV - VIDEO MAKER | Official Premium</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#000;color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:#111;border-bottom:2px solid #ff0000;position:sticky;top:0;z-index:10}
+.logo{font-size:24px;font-weight:900}.logo span{color:#ff0000}
+.badge{background:linear-gradient(45deg,#FFD700,#ff0000);color:#000;padding:5px 12px;border-radius:20px;font-weight:800;font-size:12px}
+main{max-width:700px;margin:auto;padding:20px}
+h1{font-size:28px;text-align:center;line-height:1.2}h1 span{color:#FFD700}
+.subtitle{text-align:center;color:#aaa;margin:10px 0 20px}
+.card{background:#151515;border:1px solid #333;border-radius:15px;padding:18px;margin-bottom:15px}
+.card h2{font-size:17px;margin-bottom:12px}
+input[type=file],input[type=text],select{width:100%;padding:13px;margin:6px 0;background:#222;color:#fff;border:1px solid #444;border-radius:10px}
+label{font-size:13px;color:#FFD700;font-weight:700;display:block;margin-top:10px}
+#preview{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#preview img{width:70px;height:70px;object-fit:cover;border-radius:10px;border:2px solid #FFD700}
+.templates-premium{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.templates-premium .tpl{display:flex;flex-direction:column;align-items:center;gap:5px;background:#1a1a1a;border:2px solid #333;padding:15px;border-radius:15px;color:#fff;cursor:pointer;font-weight:700;font-size:13px}
+.templates-premium .tpl.active{border-color:#FFD700;background:#2a2200;transform:scale(1.03)}
+.templates-premium svg{width:60px;height:60px;animation:spin 4s linear infinite}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.tpl[data-tpl="love-heart"] svg{animation:heartbeat 1s infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+.audio-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.audio-btn{background:#222;border:1px solid #444;color:#fff;padding:10px 12px;border-radius:20px;cursor:pointer;font-size:13px}
+.audio-btn.active{background:#ff0000;border-color:#ff0000}
+#makeBtn{width:100%;padding:16px;background:linear-gradient(90deg,#ff0000,#FFD700);border:none;color:#000;font-size:18px;font-weight:900;border-radius:12px;cursor:pointer}
+#status{text-align:center;margin:12px 0;color:#FFD700;font-weight:700}
+#finalVideo{width:100%;border-radius:12px;background:#000}
+#downloadBtn{display:block;text-align:center;background:#00c853;color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:800;margin:10px 0}
+.share{display:flex;gap:8px;flex-wrap:wrap}
+.share a{flex:1;text-align:center;background:#222;padding:10px;border-radius:10px;color:#fff;text-decoration:none;font-size:13px}
+footer{text-align:center;color:#666;padding:20px;font-size:12px}
+</style>
 </head>
 <body>
+
 <header>
   <div class="logo">🔴 <span>NEXUS</span> TV</div>
-  <div class="badge">OFFICIAL VIDEO MAKER</div>
+  <div class="badge">OFFICIAL PREMIUM</div>
 </header>
 
 <main>
   <h1>Tengeneza Video ya <span>Premium</span> kwa Sekunde 30</h1>
-  <p>Upload picha nyingi, chagua template, download, tuma TikTok / Instagram</p>
+  <p class="subtitle">Upload picha nyingi, chagua template, weka audio, download, tuma TikTok / Instagram</p>
 
-  <!-- STEP 1 -->
+  <!-- 1 UPLOAD -->
   <div class="card">
     <h2>1️⃣ Upload Picha Zako (Max 20)</h2>
     <input type="file" id="upload" accept="image/*" multiple>
     <div id="preview"></div>
   </div>
 
-  <!-- STEP 2 -->
+  <!-- 2 TEMPLATE PREMIUM KUZUNGUKA -->
   <div class="card">
-    <h2>2️⃣ Chagua Template ya NexusTV</h2>
-    <div class="templates">
-      <button class="tpl active" data-tpl="bashasha">🎉 BASHASHA - Dhahabu</button>
-      <button class="tpl" data-tpl="love">❤️ LOVE - Couple</button>
-      <button class="tpl" data-tpl="movie">🎬 MOVIE - Contamination</button>
-      <button class="tpl" data-tpl="tiktok">📱 TIKTOK - Viral</button>
-      <button class="tpl" data-tpl="birthday">🎂 BIRTHDAY</button>
+    <h2>2️⃣ Chagua Template Premium - Zinazozunguka 🔄</h2>
+    <div class="templates-premium">
+      <button class="tpl active" data-tpl="gold-ring">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3" stroke-dasharray="10 5"/><circle cx="50" cy="50" r="30" fill="none" stroke="#ff0000" stroke-width="2"/></svg>
+        👑 GOLD RING
+      </button>
+      <button class="tpl" data-tpl="neon-circle">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#00f2ea" stroke-width="4" stroke-dasharray="20 10"/><circle cx="50" cy="50" r="35" fill="none" stroke="#ff0050" stroke-width="3"/></svg>
+        💜 NEON TIKTOK
+      </button>
+      <button class="tpl" data-tpl="love-heart">
+        <svg viewBox="0 0 100 100"><path d="M50 85 C20 60 10 40 25 25 C35 15 50 20 50 35 C50 20 65 15 75 25 C90 40 80 60 50 85Z" fill="#ff2d55"/></svg>
+        ❤️ LOVE HEART
+      </button>
+      <button class="tpl" data-tpl="movie-ufo">
+        <svg viewBox="0 0 100 100"><ellipse cx="50" cy="40" rx="35" ry="12" fill="#00ff00"/><circle cx="50" cy="35" r="10" fill="#fff"/><rect x="35" y="50" width="5" height="20" fill="#00ff00"/><rect x="60" y="50" width="5" height="20" fill="#00ff00"/></svg>
+        👽 MOVIE UFO
+      </button>
+      <button class="tpl" data-tpl="crown-bashasha">
+        <svg viewBox="0 0 100 100"><path d="M10 70 L20 30 L40 55 L50 25 L60 55 L80 30 L90 70 Z" fill="#FFD700"/></svg>
+        👑 BASHASHA CROWN
+      </button>
+      <button class="tpl" data-tpl="birthday">
+        <svg viewBox="0 0 100 100"><rect x="20" y="50" width="60" height="30" rx="5" fill="#ff9a00"/><rect x="45" y="20" width="10" height="30" fill="#ff00a8"/><circle cx="50" cy="15" r="8" fill="#FFD700"/></svg>
+        🎂 BIRTHDAY
+      </button>
     </div>
   </div>
 
-  <!-- STEP 3 -->
+  <!-- 3 MAANDISHI + RATIO -->
   <div class="card">
-    <h2>3️⃣ Andika Jina / Maandishi</h2>
-    <input type="text" id="topText" placeholder="Mfano: BASHASHA YA NEXUS TV" value="NEXUS TV PRESENTS">
-    <input type="text" id="bottomText" placeholder="Mfano: Happy Birthday Mama" value="BASHASHA 🔥">
-    <select id="music">
-      <option value="none">Bila Muziki</option>
-      <option value="amapiano">Amapiano Beat</option>
-      <option value="bongo">Bongo Flava Beat</option>
-      <option value="gospel">Gospel</option>
-    </select>
+    <h2>3️⃣ Maandishi & Ukubwa</h2>
+    <input type="text" id="topText" placeholder="Maandishi ya Juu" value="NEXUS TV PRESENTS">
+    <input type="text" id="bottomText" placeholder="Maandishi ya Chini" value="BASHASHA 🔥">
     <select id="ratio">
       <option value="9:16">TikTok / Reels - 9:16 (Wima)</option>
       <option value="1:1">Instagram Post - 1:1</option>
@@ -54,10 +99,25 @@
     </select>
   </div>
 
+  <!-- 4 AUDIO KAMA CAPCUT -->
+  <div class="card">
+    <h2>4️⃣ Weka Audio - Kama CapCut 🎵</h2>
+    <label>🎤 Weka Audio Yako Mwenyewe (MP3)</label>
+    <input type="file" id="audioUpload" accept="audio/*">
+    <label>🔥 Audio za Mwanzo za NexusTV</label>
+    <div class="audio-list">
+      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/09/11/audio_123.mp3">🎵 Amapiano Beat 1</button>
+      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2022/10/25/audio_456.mp3">🎵 Bongo Flava Beat 2</button>
+      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/05/20/audio_789.mp3">🎵 Gospel Beat 3</button>
+      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/01/15/audio_101.mp3">🎵 Love Slow Beat 4</button>
+      <button class="audio-btn active" data-audio="none">🔇 Bila Muziki</button>
+    </div>
+    <audio id="audioPlayer" controls style="width:100%;margin-top:10px"></audio>
+  </div>
+
   <button id="makeBtn">✨ TENGENEZA VIDEO SASA</button>
   <div id="status"></div>
 
-  <!-- PREVIEW -->
   <div class="card" id="resultCard" style="display:none">
     <h2>✅ Video Yako Iko Tayari!</h2>
     <video id="finalVideo" controls playsinline></video>
@@ -65,13 +125,136 @@
     <a id="downloadBtn" download="NexusTV-Video.mp4">⬇️ DOWNLOAD VIDEO</a>
     <div class="share">
       <a href="https://www.tiktok.com/upload" target="_blank">📱 Tuma TikTok</a>
-      <a href="https://www.instagram.com/reels/" target="_blank">📸 Tuma Instagram Reels</a>
-      <a href="https://whatsapp.com/channel/0029VbBuJ4qCHDyg5tudvN0H" target="_blank">💚 Tuma WhatsApp Channel</a>
+      <a href="https://www.instagram.com/reels/" target="_blank">📸 Tuma Instagram</a>
+      <a href="https://whatsapp.com/channel/0029VbBuJ4qCHDyg5tudvN0H" target="_blank">💚 WhatsApp Channel</a>
     </div>
   </div>
 </main>
 
 <footer>NEXUS TV © 2026 - Officially Made in Tanzania 🇹🇿</footer>
-<script src="app.js"></script>
+
+<script>
+let files=[];
+let selectedTpl='gold-ring';
+let selectedAudio=null;
+
+document.getElementById('upload').addEventListener('change',(e)=>{
+  files=[...e.target.files].slice(0,20);
+  const prev=document.getElementById('preview');
+  prev.innerHTML='';
+  files.forEach(f=>{
+    const img=document.createElement('img');
+    img.src=URL.createObjectURL(f); prev.appendChild(img);
+  });
+});
+
+document.querySelectorAll('.tpl').forEach(btn=>{
+  btn.onclick=()=>{
+    document.querySelectorAll('.tpl').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active'); selectedTpl=btn.dataset.tpl;
+  }
+});
+
+document.getElementById('audioUpload').addEventListener('change',(e)=>{
+  const url=URL.createObjectURL(e.target.files[0]);
+  document.getElementById('audioPlayer').src=url;
+  document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));
+});
+
+document.querySelectorAll('.audio-btn').forEach(btn=>{
+  btn.onclick=()=>{
+    document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const url=btn.dataset.audio;
+    if(url==='none'){document.getElementById('audioPlayer').src='';}
+    else{document.getElementById('audioPlayer').src=url;}
+  }
+});
+
+document.getElementById('makeBtn').onclick=async()=>{
+  if(files.length<2){alert('Weka angalau picha 2');return;}
+  const status=document.getElementById('status');
+  status.innerHTML='⏳ Inatengeneza video Premium... SVG inazunguka...';
+
+  const canvas=document.createElement('canvas');
+  const ratio=document.getElementById('ratio').value;
+  if(ratio==='9:16'){canvas.width=720;canvas.height=1280;}
+  else if(ratio==='1:1'){canvas.width=720;canvas.height=720;}
+  else{canvas.width=1280;canvas.height=720;}
+  const ctx=canvas.getContext('2d');
+  const topText=document.getElementById('topText').value;
+  const bottomText=document.getElementById('bottomText').value;
+
+  const stream=canvas.captureStream(30);
+  const audioEl=document.getElementById('audioPlayer');
+  let finalStream=stream;
+  if(audioEl.src){
+    try{
+      const audioCtx=new AudioContext();
+      const source=audioCtx.createMediaElementSource(audioEl);
+      const dest=audioCtx.createMediaStreamDestination();
+      source.connect(dest); source.connect(audioCtx.destination);
+      finalStream=new MediaStream([...stream.getVideoTracks(), ...dest.stream.getAudioTracks()]);
+      audioEl.play();
+    }catch(e){console.log('Audio error',e);}
+  }
+
+  const recorder=new MediaRecorder(finalStream,{mimeType:'video/webm;codecs=vp9,opus'});
+  let chunks=[];
+  recorder.ondataavailable=e=>chunks.push(e.data);
+  recorder.onstop=()=>{
+    const blob=new Blob(chunks,{type:'video/mp4'});
+    const url=URL.createObjectURL(blob);
+    document.getElementById('finalVideo').src=url;
+    document.getElementById('downloadBtn').href=url;
+    document.getElementById('resultCard').style.display='block';
+    status.innerHTML='✅ Video Premium Iko Tayari! Na Audio!';
+    if(audioEl) audioEl.pause();
+    window.scrollTo(0,document.body.scrollHeight);
+  };
+  recorder.start();
+
+  const images=await Promise.all(files.map(f=>new Promise(res=>{
+    const im=new Image(); im.onload=()=>res(im); im.src=URL.createObjectURL(f);
+  })));
+
+  let idx=0, angle=0;
+  const interval=setInterval(()=>{
+    const img=images[idx%images.length];
+    ctx.fillStyle='#000'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    const scale=Math.max(canvas.width/img.width, canvas.height/img.height);
+    const w=img.width*scale, h=img.height*scale;
+    ctx.drawImage(img,(canvas.width-w)/2,(canvas.height-h)/2,w,h);
+    const g=ctx.createLinearGradient(0,0,0,canvas.height);
+    g.addColorStop(0,'rgba(0,0,0,0.7)'); g.addColorStop(0.5,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,0.9)');
+    ctx.fillStyle=g; ctx.fillRect(0,0,canvas.width,canvas.height);
+
+    // SVG KUZUNGUKA
+    ctx.save(); ctx.translate(canvas.width/2,canvas.height/2); ctx.rotate(angle);
+    ctx.strokeStyle='#FFD700'; ctx.lineWidth=6; ctx.setLineDash([20,10]);
+    ctx.beginPath(); ctx.arc(0,0,320,0,Math.PI*2); ctx.stroke();
+    ctx.strokeStyle='#ff0000'; ctx.setLineDash([10,15]);
+    ctx.beginPath(); ctx.arc(0,0,290,0,Math.PI*2); ctx.stroke();
+    ctx.restore();
+    angle+=0.05;
+
+    if(selectedTpl==='love-heart'){ctx.font='100px Arial';ctx.textAlign='center';ctx.fillText('❤️',canvas.width/2,300);}
+    else if(selectedTpl==='movie-ufo'){ctx.font='80px Arial';ctx.textAlign='center';ctx.fillText('👽',canvas.width/2,250);}
+    else if(selectedTpl==='crown-bashasha'){ctx.font='90px Arial';ctx.textAlign='center';ctx.fillText('👑',canvas.width/2,250);}
+    else if(selectedTpl==='birthday'){ctx.font='90px Arial';ctx.textAlign='center';ctx.fillText('🎂',canvas.width/2,250);}
+
+    ctx.textAlign='center';
+    ctx.fillStyle='#FFD700'; ctx.font=`900 ${canvas.width*0.07}px Arial`;
+    ctx.fillText(topText, canvas.width/2, 90);
+    ctx.fillStyle='#fff'; ctx.font=`800 ${canvas.width*0.08}px Arial`;
+    ctx.fillText(bottomText, canvas.width/2, canvas.height-60);
+    ctx.font='700 22px Arial'; ctx.fillStyle='#FFD700';
+    ctx.fillText('NEXUS TV • OFFICIAL • PREMIUM', canvas.width/2, canvas.height-20);
+    idx++;
+  },2000);
+
+  setTimeout(()=>{clearInterval(interval); recorder.stop();}, images.length*2000);
+};
+</script>
 </body>
 </html>

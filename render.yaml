@@ -1,6 +1,7 @@
 services:
     - type: web
-    name: nexustv-studio
-    env: node
+    name: nexustv-maker
+    env: static
     buildCommand: npm install
     startCommand: npm start
+    staticPublishPath: .

@@ -1,7 +1,8 @@
 services:
     - type: web
-    name: nexustv-maker
-    env: static
+    name: nexustv-studio
+    env: node
+    plan: free
     buildCommand: npm install
-    startCommand: npm start
-    staticPublishPath: .
+    startCommand: node server.js
+    autoDeploy: true

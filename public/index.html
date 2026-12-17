@@ -30,7 +30,8 @@ label{font-size:13px;color:#FFD700;font-weight:700;display:block;margin-top:10px
 .audio-btn{background:#222;border:1px solid #444;color:#fff;padding:10px 12px;border-radius:20px;cursor:pointer;font-size:13px}
 .audio-btn.active{background:#ff0000;border-color:#ff0000}
 #makeBtn{width:100%;padding:16px;background:linear-gradient(90deg,#ff0000,#FFD700);border:none;color:#000;font-size:18px;font-weight:900;border-radius:12px;cursor:pointer}
-#status{text-align:center;margin:12px 0;color:#FFD700;font-weight:700}
+#makeBtnPro{width:100%;padding:16px;background:linear-gradient(90deg,#00c853,#00f2ea);border:none;color:#000;font-size:17px;font-weight:900;border-radius:12px;cursor:pointer;margin-top:10px}
+#status,#proStatus{text-align:center;margin:12px 0;color:#FFD700;font-weight:700}
 #finalVideo{width:100%;border-radius:12px;background:#000}
 #downloadBtn{display:block;text-align:center;background:#00c853;color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:800;margin:10px 0}
 .share{display:flex;gap:8px;flex-wrap:wrap}
@@ -39,311 +40,104 @@ footer{text-align:center;color:#666;padding:20px;font-size:12px}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="logo">🔴 <span>NEXUS</span> TV</div>
-  <div class="badge">OFFICIAL PREMIUM</div>
-</header>
-
+<header><div class="logo">🔴 <span>NEXUS</span> TV</div><div class="badge">OFFICIAL PREMIUM</div></header>
 <main>
-  <h1>Tengeneza Video ya <span>Premium</span> kwa Sekunde 30</h1>
-  <p class="subtitle">Upload picha nyingi, chagua template, weka audio, download, tuma TikTok / Instagram</p>
+<h1>Tengeneza Video ya <span>Premium</span> kwa Sekunde 30</h1>
+<p class="subtitle">Upload picha nyingi, chagua template, weka audio, download, tuma TikTok / Instagram</p>
 
-  <div class="card">
-    <h2>1️⃣ Upload Picha Zako (Max 20)</h2>
-    <input type="file" id="upload" accept="image/*" multiple>
-    <div id="preview"></div>
-  </div>
+<div class="card"><h2>1️⃣ Upload Picha Zako (Max 20)</h2><input type="file" id="upload" accept="image/*" multiple><div id="preview"></div></div>
 
-  <div class="card">
-    <h2>2️⃣ Chagua Template Premium - Aina Nyingi 🔄</h2>
-    <div class="templates-premium">
-      <button class="tpl active" data-tpl="gold-ring">
-        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3" stroke-dasharray="10 5"/><circle cx="50" cy="50" r="30" fill="none" stroke="#ff0000" stroke-width="2"/></svg>
-        👑 GOLD RING - Kuzunguka
-      </button>
-      <button class="tpl" data-tpl="neon-circle">
-        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#00f2ea" stroke-width="4" stroke-dasharray="20 10"/><circle cx="50" cy="50" r="35" fill="none" stroke="#ff0050" stroke-width="3"/></svg>
-        💜 NEON TIKTOK
-      </button>
-      <button class="tpl" data-tpl="love-heart">
-        <svg viewBox="0 0 100 100"><path d="M50 85 C20 60 10 40 25 25 C35 15 50 20 50 35 C50 20 65 15 75 25 C90 40 80 60 50 85Z" fill="#ff2d55"/></svg>
-        ❤️ LOVE - Kupanda Juu
-      </button>
-      <button class="tpl" data-tpl="movie-ufo">
-        <svg viewBox="0 0 100 100"><ellipse cx="50" cy="40" rx="35" ry="12" fill="#00ff00"/><circle cx="50" cy="35" r="10" fill="#fff"/></svg>
-        👽 MOVIE UFO
-      </button>
-      <button class="tpl" data-tpl="crown-bashasha">
-        <svg viewBox="0 0 100 100"><path d="M10 70 L20 30 L40 55 L50 25 L60 55 L80 30 L90 70 Z" fill="#FFD700"/></svg>
-        👑 BASHASHA CROWN
-      </button>
-      <button class="tpl" data-tpl="birthday">
-        <svg viewBox="0 0 100 100"><rect x="20" y="50" width="60" height="30" rx="5" fill="#ff9a00"/><rect x="45" y="20" width="10" height="30" fill="#ff00a8"/><circle cx="50" cy="15" r="8" fill="#FFD700"/></svg>
-        🎂 BIRTHDAY - Baluni Kupanda
-      </button>
-      <button class="tpl" data-tpl="christmas">
-        <svg viewBox="0 0 100 100"><path d="M50 10 L70 40 L60 40 L80 65 L65 65 L90 95 L10 95 L35 65 L20 65 L40 40 L30 40 Z" fill="#00c853"/><circle cx="50" cy="8" r="7" fill="#FFD700"/></svg>
-        🎄 CHRISTMAS - Theluji Kushuka
-      </button>
-      <button class="tpl" data-tpl="flowers">
-        <svg viewBox="0 0 100 100"><circle cx="50" cy="30" r="15" fill="#ff8fab"/><circle cx="35" cy="50" r="15" fill="#ff2d55"/><circle cx="65" cy="50" r="15" fill="#ff2d55"/><circle cx="50" cy="70" r="15" fill="#ff8fab"/><circle cx="50" cy="50" r="12" fill="#FFD700"/></svg>
-        🌸 MAUA - Kushuka + Kupanda
-      </button>
-      <button class="tpl" data-tpl="rolling">
-        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#00f2ea" stroke-width="5" stroke-dasharray="15 10"/><text x="50" y="60" text-anchor="middle" font-size="30">🔄</text></svg>
-        🔄 ROLLING - Picha Kuzunguka
-      </button>
-      <button class="tpl" data-tpl="snow">
-        <svg viewBox="0 0 100 100"><text x="50" y="65" text-anchor="middle" font-size="60">❄️</text></svg>
-        ❄️ SNOW - Kushuka Pole Pole
-      </button>
-      <button class="tpl" data-tpl="bubbles">
-        <svg viewBox="0 0 100 100"><circle cx="30" cy="60" r="15" fill="none" stroke="#00f2ea" stroke-width="3"/><circle cx="65" cy="40" r="20" fill="none" stroke="#ff8fab" stroke-width="3"/><circle cx="50" cy="75" r="10" fill="none" stroke="#FFD700" stroke-width="3"/></svg>
-        🫧 BUBBLES - Kupanda Juu
-      </button>
-      <button class="tpl" data-tpl="fireworks">
-        <svg viewBox="0 0 100 100"><text x="50" y="65" text-anchor="middle" font-size="55">🎆</text></svg>
-        🎆 FIREWORKS - Kulipuka
-      </button>
-    </div>
-  </div>
+<div class="card"><h2>2️⃣ Chagua Template Premium - Aina Nyingi 🔄</h2>
+<div class="templates-premium">
+<button class="tpl active" data-tpl="gold-ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#FFD700" stroke-width="3" stroke-dasharray="10 5"/><circle cx="50" cy="50" r="30" fill="none" stroke="#ff0000" stroke-width="2"/></svg>👑 GOLD RING</button>
+<button class="tpl" data-tpl="neon-circle"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="#00f2ea" stroke-width="4" stroke-dasharray="20 10"/><circle cx="50" cy="50" r="35" fill="none" stroke="#ff0050" stroke-width="3"/></svg>💜 NEON TIKTOK</button>
+<button class="tpl" data-tpl="love-heart"><svg viewBox="0 0 100 100"><path d="M50 85 C20 60 10 40 25 25 C35 15 50 20 50 35 C50 20 65 15 75 25 C90 40 80 60 50 85Z" fill="#ff2d55"/></svg>❤️ LOVE - Kupanda Juu</button>
+<button class="tpl" data-tpl="movie-ufo"><svg viewBox="0 0 100 100"><ellipse cx="50" cy="40" rx="35" ry="12" fill="#00ff00"/><circle cx="50" cy="35" r="10" fill="#fff"/></svg>👽 MOVIE UFO</button>
+<button class="tpl" data-tpl="crown-bashasha"><svg viewBox="0 0 100 100"><path d="M10 70 L20 30 L40 55 L50 25 L60 55 L80 30 L90 70 Z" fill="#FFD700"/></svg>👑 BASHASHA CROWN</button>
+<button class="tpl" data-tpl="birthday"><svg viewBox="0 0 100 100"><rect x="20" y="50" width="60" height="30" rx="5" fill="#ff9a00"/><rect x="45" y="20" width="10" height="30" fill="#ff00a8"/><circle cx="50" cy="15" r="8" fill="#FFD700"/></svg>🎂 BIRTHDAY</button>
+<button class="tpl" data-tpl="christmas"><svg viewBox="0 0 100 100"><path d="M50 10 L70 40 L60 40 L80 65 L65 65 L90 95 L10 95 L35 65 L20 65 L40 40 L30 40 Z" fill="#00c853"/><circle cx="50" cy="8" r="7" fill="#FFD700"/></svg>🎄 CHRISTMAS</button>
+<button class="tpl" data-tpl="flowers"><svg viewBox="0 0 100 100"><circle cx="50" cy="30" r="15" fill="#ff8fab"/><circle cx="35" cy="50" r="15" fill="#ff2d55"/><circle cx="65" cy="50" r="15" fill="#ff2d55"/><circle cx="50" cy="70" r="15" fill="#ff8fab"/><circle cx="50" cy="50" r="12" fill="#FFD700"/></svg>🌸 MAUA</button>
+<button class="tpl" data-tpl="rolling"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#00f2ea" stroke-width="5" stroke-dasharray="15 10"/><text x="50" y="60" text-anchor="middle" font-size="30">🔄</text></svg>🔄 ROLLING</button>
+<button class="tpl" data-tpl="snow"><svg viewBox="0 0 100 100"><text x="50" y="65" text-anchor="middle" font-size="60">❄️</text></svg>❄️ SNOW</button>
+<button class="tpl" data-tpl="bubbles"><svg viewBox="0 0 100 100"><circle cx="30" cy="60" r="15" fill="none" stroke="#00f2ea" stroke-width="3"/><circle cx="65" cy="40" r="20" fill="none" stroke="#ff8fab" stroke-width="3"/><circle cx="50" cy="75" r="10" fill="none" stroke="#FFD700" stroke-width="3"/></svg>🫧 BUBBLES</button>
+<button class="tpl" data-tpl="fireworks"><svg viewBox="0 0 100 100"><text x="50" y="65" text-anchor="middle" font-size="55">🎆</text></svg>🎆 FIREWORKS</button>
+</div></div>
 
-  <div class="card">
-    <h2>3️⃣ Maandishi & Ukubwa</h2>
-    <input type="text" id="topText" placeholder="Maandishi ya Juu" value="NEXUS TV PRESENTS">
-    <input type="text" id="bottomText" placeholder="Maandishi ya Chini" value="MERRY CHRISTMAS 🎄">
-    <select id="ratio">
-      <option value="9:16">TikTok / Reels - 9:16 (Wima)</option>
-      <option value="1:1">Instagram Post - 1:1</option>
-      <option value="16:9">YouTube - 16:9</option>
-    </select>
-  </div>
+<div class="card"><h2>3️⃣ Maandishi & Ukubwa</h2>
+<input type="text" id="topText" placeholder="Maandishi ya Juu" value="NEXUS TV PRESENTS">
+<input type="text" id="bottomText" placeholder="Maandishi ya Chini" value="MERRY CHRISTMAS 🎄">
+<select id="ratio"><option value="9:16">TikTok / Reels - 9:16 (Wima)</option><option value="1:1">Instagram Post - 1:1</option><option value="16:9">YouTube - 16:9</option></select>
+</div>
 
-  <div class="card">
-    <h2>4️⃣ Weka Audio - Kama CapCut 🎵</h2>
-    <label>🎤 Weka Audio Yako Mwenyewe (MP3)</label>
-    <input type="file" id="audioUpload" accept="audio/*">
-    <label>🔥 Audio za Mwanzo za NexusTV</label>
-    <div class="audio-list">
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/09/11/audio_123.mp3">🎵 Amapiano Beat 1</button>
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2022/10/25/audio_456.mp3">🎵 Bongo Flava Beat 2</button>
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/05/20/audio_789.mp3">🎵 Gospel Beat 3</button>
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/01/15/audio_101.mp3">🎵 Love Slow Beat 4</button>
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2022/11/22/audio_christmas.mp3">🎄 Christmas Carol</button>
-      <button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/12/01/audio_jingle.mp3">🔔 Jingle Bells Beat</button>
-      <button class="audio-btn active" data-audio="none">🔇 Bila Muziki</button>
-    </div>
-    <audio id="audioPlayer" controls style="width:100%;margin-top:10px"></audio>
-  </div>
+<div class="card"><h2>4️⃣ Weka Audio - Kama CapCut 🎵</h2>
+<label>🎤 Weka Audio Yako Mwenyewe (MP3)</label><input type="file" id="audioUpload" accept="audio/*">
+<label>🔥 Audio za Mwanzo za NexusTV</label>
+<div class="audio-list">
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/09/11/audio_123.mp3">🎵 Amapiano Beat 1</button>
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2022/10/25/audio_456.mp3">🎵 Bongo Flava Beat 2</button>
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/05/20/audio_789.mp3">🎵 Gospel Beat 3</button>
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/01/15/audio_101.mp3">🎵 Love Slow Beat 4</button>
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2022/11/22/audio_christmas.mp3">🎄 Christmas Carol</button>
+<button class="audio-btn" data-audio="https://cdn.pixabay.com/audio/2023/12/01/audio_jingle.mp3">🔔 Jingle Bells</button>
+<button class="audio-btn active" data-audio="none">🔇 Bila Muziki</button>
+</div>
+<audio id="audioPlayer" controls style="width:100%;margin-top:10px"></audio>
+</div>
 
-  <button id="makeBtn">✨ TENGENEZA VIDEO SASA</button>
-  <div id="status"></div>
+<button id="makeBtn">✨ TENGENEZA VIDEO SASA - BURE (Canvas)</button>
+<button id="makeBtnPro">🚀 TENGENEZA KWA JSON2VIDEO - Premium Cloud (4K)</button>
+<div id="status"></div><div id="proStatus"></div>
 
-  <div class="card" id="resultCard" style="display:none">
-    <h2>✅ Video Yako Iko Tayari!</h2>
-    <video id="finalVideo" controls playsinline></video>
-    <br>
-    <a id="downloadBtn" download="NexusTV-Video.mp4">⬇️ DOWNLOAD VIDEO</a>
-    <div class="share">
-      <a href="https://www.tiktok.com/upload" target="_blank">📱 Tuma TikTok</a>
-      <a href="https://www.instagram.com/reels/" target="_blank">📸 Tuma Instagram</a>
-      <a href="https://whatsapp.com/channel/0029VbBuJ4qCHDyg5tudvN0H" target="_blank">💚 WhatsApp Channel</a>
-    </div>
-  </div>
+<div class="card" id="resultCard" style="display:none">
+<h2>✅ Video Yako Iko Tayari!</h2><video id="finalVideo" controls playsinline></video><br>
+<a id="downloadBtn" download="NexusTV-Video.mp4">⬇️ DOWNLOAD VIDEO</a>
+<div class="share"><a href="https://www.tiktok.com/upload" target="_blank">📱 Tuma TikTok</a><a href="https://www.instagram.com/reels/" target="_blank">📸 Tuma Instagram</a><a href="https://whatsapp.com/channel/0029VbBuJ4qCHDyg5tudvN0H" target="_blank">💚 WhatsApp Channel</a></div>
+</div>
 </main>
-
 <footer>NEXUS TV © 2026 - Officially Made in Tanzania 🇹🇿</footer>
 
 <script>
-let files=[];
-let selectedTpl='gold-ring';
+let files=[]; let selectedTpl='gold-ring';
+document.getElementById('upload').addEventListener('change',(e)=>{files=[...e.target.files].slice(0,20);const prev=document.getElementById('preview');prev.innerHTML='';files.forEach(f=>{const img=document.createElement('img');img.src=URL.createObjectURL(f);prev.appendChild(img);});});
+document.querySelectorAll('.tpl').forEach(btn=>{btn.onclick=()=>{document.querySelectorAll('.tpl').forEach(b=>b.classList.remove('active'));btn.classList.add('active');selectedTpl=btn.dataset.tpl;}});
+document.getElementById('audioUpload').addEventListener('change',(e)=>{const url=URL.createObjectURL(e.target.files[0]);document.getElementById('audioPlayer').src=url;document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));});
+document.querySelectorAll('.audio-btn').forEach(btn=>{btn.onclick=()=>{document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const url=btn.dataset.audio;if(url==='none'){document.getElementById('audioPlayer').src='';}else{document.getElementById('audioPlayer').src=url;}};});
 
-document.getElementById('upload').addEventListener('change',(e)=>{
-  files=[...e.target.files].slice(0,20);
-  const prev=document.getElementById('preview');
-  prev.innerHTML='';
-  files.forEach(f=>{
-    const img=document.createElement('img');
-    img.src=URL.createObjectURL(f); prev.appendChild(img);
-  });
-});
-
-document.querySelectorAll('.tpl').forEach(btn=>{
-  btn.onclick=()=>{
-    document.querySelectorAll('.tpl').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active'); selectedTpl=btn.dataset.tpl;
-  }
-});
-
-document.getElementById('audioUpload').addEventListener('change',(e)=>{
-  const url=URL.createObjectURL(e.target.files[0]);
-  document.getElementById('audioPlayer').src=url;
-  document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));
-});
-
-document.querySelectorAll('.audio-btn').forEach(btn=>{
-  btn.onclick=()=>{
-    document.querySelectorAll('.audio-btn').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');
-    const url=btn.dataset.audio;
-    if(url==='none'){document.getElementById('audioPlayer').src='';}
-    else{document.getElementById('audioPlayer').src=url;}
-  }
-});
+// JSON2VIDEO PRO - Kupitia Server Proxy Salama
+document.getElementById('makeBtnPro').onclick=async()=>{
+  const proStatus=document.getElementById('proStatus');
+  if(files.length<1){alert('Weka angalau picha 1');return;}
+  proStatus.innerHTML='⏳ Inatuma kwenye JSON2Video Cloud...';
+  const topText=document.getElementById('topText').value;
+  const bottomText=document.getElementById('bottomText').value;
+  try{
+    const res=await fetch('/api/render',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({template:'YOUR_TEMPLATE_ID',variables:{name:topText,title:bottomText,image1:'https://images.unsplash.com/photo-1514525253161-7a46d19cd819',price:'NEXUS TV'}})});
+    const data=await res.json(); proStatus.innerHTML='✅ Imetumwa! Project: '+(data.project||data.id||JSON.stringify(data).slice(0,100));
+  }catch(e){proStatus.innerHTML='❌ Error: '+e.message;}
+};
 
 document.getElementById('makeBtn').onclick=async()=>{
   if(files.length<2){alert('Weka angalau picha 2');return;}
-  const status=document.getElementById('status');
-  status.innerHTML='⏳ Inatengeneza video Premium... Theluji / Maua zinashuka...';
-
-  const canvas=document.createElement('canvas');
-  const ratio=document.getElementById('ratio').value;
-  if(ratio==='9:16'){canvas.width=720;canvas.height=1280;}
-  else if(ratio==='1:1'){canvas.width=720;canvas.height=720;}
-  else{canvas.width=1280;canvas.height=720;}
-  const ctx=canvas.getContext('2d');
-  const topText=document.getElementById('topText').value;
-  const bottomText=document.getElementById('bottomText').value;
-
-  const stream=canvas.captureStream(30);
-  const audioEl=document.getElementById('audioPlayer');
-  let finalStream=stream;
-  if(audioEl.src){
-    try{
-      const audioCtx=new AudioContext();
-      const source=audioCtx.createMediaElementSource(audioEl);
-      const dest=audioCtx.createMediaStreamDestination();
-      source.connect(dest); source.connect(audioCtx.destination);
-      finalStream=new MediaStream([...stream.getVideoTracks(), ...dest.stream.getAudioTracks()]);
-      audioEl.play();
-    }catch(e){console.log('Audio error',e);}
-  }
-
-  const recorder=new MediaRecorder(finalStream,{mimeType:'video/webm;codecs=vp9,opus'});
-  let chunks=[];
+  const status=document.getElementById('status'); status.innerHTML='⏳ Inatengeneza video Premium...';
+  const canvas=document.createElement('canvas'); const ratio=document.getElementById('ratio').value;
+  if(ratio==='9:16'){canvas.width=720;canvas.height=1280;} else if(ratio==='1:1'){canvas.width=720;canvas.height=720;} else{canvas.width=1280;canvas.height=720;}
+  const ctx=canvas.getContext('2d'); const topText=document.getElementById('topText').value; const bottomText=document.getElementById('bottomText').value;
+  const stream=canvas.captureStream(30); const audioEl=document.getElementById('audioPlayer'); let finalStream=stream;
+  if(audioEl.src){ try{ const audioCtx=new AudioContext(); const source=audioCtx.createMediaElementSource(audioEl); const dest=audioCtx.createMediaStreamDestination(); source.connect(dest); source.connect(audioCtx.destination); finalStream=new MediaStream([...stream.getVideoTracks(), ...dest.stream.getAudioTracks()]); audioEl.play(); }catch(e){console.log(e);} }
+  const recorder=new MediaRecorder(finalStream,{mimeType:'video/webm;codecs=vp9,opus'}); let chunks=[];
   recorder.ondataavailable=e=>chunks.push(e.data);
-  recorder.onstop=()=>{
-    const blob=new Blob(chunks,{type:'video/mp4'});
-    const url=URL.createObjectURL(blob);
-    document.getElementById('finalVideo').src=url;
-    document.getElementById('downloadBtn').href=url;
-    document.getElementById('resultCard').style.display='block';
-    status.innerHTML='✅ Video Premium Iko Tayari! Na Audio!';
-    if(audioEl) audioEl.pause();
-    window.scrollTo(0,document.body.scrollHeight);
-  };
+  recorder.onstop=()=>{ const blob=new Blob(chunks,{type:'video/mp4'}); const url=URL.createObjectURL(blob); document.getElementById('finalVideo').src=url; document.getElementById('downloadBtn').href=url; document.getElementById('resultCard').style.display='block'; status.innerHTML='✅ Video Premium Iko Tayari!'; if(audioEl) audioEl.pause(); window.scrollTo(0,document.body.scrollHeight); };
   recorder.start();
-
-  const images=await Promise.all(files.map(f=>new Promise(res=>{
-    const im=new Image(); im.onload=()=>res(im); im.src=URL.createObjectURL(f);
-  })));
-
+  const images=await Promise.all(files.map(f=>new Promise(res=>{const im=new Image(); im.onload=()=>res(im); im.src=URL.createObjectURL(f);})));
   let idx=0, angle=0, rollAngle=0;
-
-  // ===== PARTICLES MPYA - Kila moja ina emoji moja, inashuka / inapanda / inazunguka =====
-  const particleTypes={
-    'christmas':['❄️','🎄','⭐','🎁','🔔','🧑‍🎄'],
-    'flowers':['🌸','🌺','🌹','🌷','🌻','🌼','💐'],
-    'snow':['❄️','❄️','❄️','✨','⛄','❄️'],
-    'rolling':['✨','💫','⭐','🌸'],
-    'love-heart':['❤️','💖','💘','🌹','💕'],
-    'birthday':['🎂','🎈','🎉','⭐','🎁','🎈'],
-    'gold-ring':['✨','⭐','👑','💛'],
-    'neon-circle':['💜','💙','✨','🔥'],
-    'movie-ufo':['👽','🛸','✨','💚'],
-    'crown-bashasha':['👑','✨','💛','🎉'],
-    'bubbles':['🫧','💙','🫧','✨','🫧'],
-    'fireworks':['🎆','🎇','✨','⭐','💥']
-  };
-  let particles=[];
-  for(let i=0;i<90;i++){
-    let list=particleTypes[selectedTpl] || ['✨','⭐','🌸'];
-    // Aina: 50% kushuka chini, 30% kupanda juu, 20% kuzunguka katikati
-    let rand=Math.random();
-    let type = rand<0.5 ? 'down' : rand<0.8 ? 'up' : 'spin';
-    particles.push({
-      x: Math.random()*canvas.width,
-      y: Math.random()*canvas.height,
-      size: 20 + Math.random()*24,
-      speedY: 0.8 + Math.random()*2.2,
-      speedX: -1 + Math.random()*2,
-      rotate: Math.random()*360,
-      rotateSpeed: -3 + Math.random()*6,
-      swayPhase: Math.random()*Math.PI*2,
-      emoji: list[Math.floor(Math.random()*list.length)],
-      type: type,
-      opacity: 0.75 + Math.random()*0.25
-    });
-  }
-
+  const particleTypes={'christmas':['❄️','🎄','⭐','🎁','🔔','🧑‍🎄'],'flowers':['🌸','🌺','🌹','🌷','🌻','🌼','💐'],'snow':['❄️','❄️','❄️','✨','⛄','❄️'],'rolling':['✨','💫','⭐','🌸'],'love-heart':['❤️','💖','💘','🌹','💕'],'birthday':['🎂','🎈','🎉','⭐','🎁','🎈'],'gold-ring':['✨','⭐','👑','💛'],'neon-circle':['💜','💙','✨','🔥'],'movie-ufo':['👽','🛸','✨','💚'],'crown-bashasha':['👑','✨','💛','🎉'],'bubbles':['🫧','💙','🫧','✨','🫧'],'fireworks':['🎆','🎇','✨','⭐','💥']};
+  let particles=[]; for(let i=0;i<90;i++){ let list=particleTypes[selectedTpl]||['✨','⭐','🌸']; let rand=Math.random(); let type=rand<0.5?'down':rand<0.8?'up':'spin'; particles.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,size:20+Math.random()*24,speedY:0.8+Math.random()*2.2,speedX:-1+Math.random()*2,rotate:Math.random()*360,rotateSpeed:-3+Math.random()*6,swayPhase:Math.random()*Math.PI*2,emoji:list[Math.floor(Math.random()*list.length)],type:type,opacity:0.75+Math.random()*0.25}); }
   const interval=setInterval(()=>{
-    const img=images[idx%images.length];
-    ctx.fillStyle='#000'; ctx.fillRect(0,0,canvas.width,canvas.height);
-
-    // ROLLING - Picha inazunguka
-    if(selectedTpl==='rolling'){
-      ctx.save();
-      ctx.translate(canvas.width/2, canvas.height/2);
-      ctx.rotate(rollAngle);
-      const scale=Math.max(canvas.width/img.width, canvas.height/img.height);
-      const w=img.width*scale*0.82, h=img.height*scale*0.82;
-      ctx.drawImage(img,-w/2,-h/2,w,h);
-      ctx.restore();
-      rollAngle+=0.07;
-    } else {
-      const scale=Math.max(canvas.width/img.width, canvas.height/img.height);
-      const w=img.width*scale, h=img.height*scale;
-      ctx.drawImage(img,(canvas.width-w)/2,(canvas.height-h)/2,w,h);
-    }
-
-    const g=ctx.createLinearGradient(0,0,0,canvas.height);
-    g.addColorStop(0,'rgba(0,0,0,0.6)'); g.addColorStop(0.5,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,0.9)');
-    ctx.fillStyle=g; ctx.fillRect(0,0,canvas.width,canvas.height);
-
-    // Gold Ring inayozunguka
-    ctx.save(); ctx.translate(canvas.width/2,canvas.height/2); ctx.rotate(angle);
-    ctx.strokeStyle='#FFD700'; ctx.lineWidth=6; ctx.setLineDash([20,10]);
-    ctx.beginPath(); ctx.arc(0,0,320,0,Math.PI*2); ctx.stroke();
-    ctx.strokeStyle='#ff0000'; ctx.setLineDash([10,15]);
-    ctx.beginPath(); ctx.arc(0,0,290,0,Math.PI*2); ctx.stroke();
-    ctx.restore();
-    angle+=0.05;
-
-    // ===== CHORA PARTICLES - Zinashuka / Kupanda / Kuzunguka Vizuri =====
-    ctx.save();
-    particles.forEach(p=>{
-      if(p.type==='down'){
-        p.y += p.speedY;
-        p.x += Math.sin(p.y/50 + p.swayPhase)*1.5 + p.speedX*0.3;
-      } else if(p.type==='up'){
-        p.y -= p.speedY*0.9;
-        p.x += Math.cos(p.y/50 + p.swayPhase)*1.2;
-      } else {
-        // SPIN - inazunguka katikati kama kimbunga kidogo
-        p.rotate += p.rotateSpeed*2;
-        p.y += p.speedY*0.3;
-        p.x += Math.sin(p.y/30)*2;
-      }
-      p.rotate += p.rotateSpeed;
-
-      if(p.y > canvas.height+40){ p.y=-40; p.x=Math.random()*canvas.width; }
-      if(p.y < -40){ p.y=canvas.height+40; p.x=Math.random()*canvas.width; }
-      if(p.x > canvas.width+40) p.x=-40;
-      if(p.x < -40) p.x=canvas.width+40;
-
-      ctx.save();
-      ctx.translate(p.x,p.y);
-      ctx.rotate(p.rotate*Math.PI/180);
-      ctx.globalAlpha=p.opacity;
-      ctx.font=`${p.size}px Arial`;
-      ctx.textAlign='center';
-      ctx.fillText(p.emoji,0,0);
-      ctx.restore();
-    });
-    ctx.restore();
-
-    // Emoji kubwa katikati
+    const img=images[idx%images.length]; ctx.fillStyle='#000'; ctx.fillRect(0,0,canvas.width,canvas.height);
+    if(selectedTpl==='rolling'){ ctx.save(); ctx.translate(canvas.width/2,canvas.height/2); ctx.rotate(rollAngle); const scale=Math.max(canvas.width/img.width,canvas.height/img.height); const w=img.width*scale*0.82,h=img.height*scale*0.82; ctx.drawImage(img,-w/2,-h/2,w,h); ctx.restore(); rollAngle+=0.07; } else { const scale=Math.max(canvas.width/img.width,canvas.height/img.height); const w=img.width*scale,h=img.height*scale; ctx.drawImage(img,(canvas.width-w)/2,(canvas.height-h)/2,w,h); }
+    const g=ctx.createLinearGradient(0,0,0,canvas.height); g.addColorStop(0,'rgba(0,0,0,0.6)'); g.addColorStop(0.5,'rgba(0,0,0,0)'); g.addColorStop(1,'rgba(0,0,0,0.9)'); ctx.fillStyle=g; ctx.fillRect(0,0,canvas.width,canvas.height);
+    ctx.save(); ctx.translate(canvas.width/2,canvas.height/2); ctx.rotate(angle); ctx.strokeStyle='#FFD700'; ctx.lineWidth=6; ctx.setLineDash([20,10]); ctx.beginPath(); ctx.arc(0,0,320,0,Math.PI*2); ctx.stroke(); ctx.strokeStyle='#ff0000'; ctx.setLineDash([10,15]); ctx.beginPath(); ctx.arc(0,0,290,0,Math.PI*2); ctx.stroke(); ctx.restore(); angle+=0.05;
+    ctx.save(); particles.forEach(p=>{ if(p.type==='down'){p.y+=p.speedY; p.x+=Math.sin(p.y/50+p.swayPhase)*1.5+p.speedX*0.3;} else if(p.type==='up'){p.y-=p.speedY*0.9; p.x+=Math.cos(p.y/50+p.swayPhase)*1.2;} else {p.rotate+=p.rotateSpeed*2; p.y+=p.speedY*0.3; p.x+=Math.sin(p.y/30)*2;} p.rotate+=p.rotateSpeed; if(p.y>canvas.height+40){p.y=-40;p.x=Math.random()*canvas.width;} if(p.y<-40){p.y=canvas.height+40;p.x=Math.random()*canvas.width;} if(p.x>canvas.width+40)p.x=-40; if(p.x<-40)p.x=canvas.width+40; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.rotate*Math.PI/180); ctx.globalAlpha=p.opacity; ctx.font=`${p.size}px Arial`; ctx.textAlign='center'; ctx.fillText(p.emoji,0,0); ctx.restore(); }); ctx.restore();
     ctx.textAlign='center';
     if(selectedTpl==='christmas'){ctx.font='100px Arial';ctx.fillText('🎄',canvas.width/2,300); ctx.font='55px Arial';ctx.fillText('MERRY CHRISTMAS 🎅',canvas.width/2,380);}
     else if(selectedTpl==='flowers'){ctx.font='90px Arial';ctx.fillText('🌸🌺🌸',canvas.width/2,250);}
@@ -354,16 +148,8 @@ document.getElementById('makeBtn').onclick=async()=>{
     else if(selectedTpl==='snow'){ctx.font='90px Arial';ctx.fillText('❄️☃️❄️',canvas.width/2,250);}
     else if(selectedTpl==='bubbles'){ctx.font='80px Arial';ctx.fillText('🫧🫧🫧',canvas.width/2,250);}
     else if(selectedTpl==='fireworks'){ctx.font='90px Arial';ctx.fillText('🎆🎇🎆',canvas.width/2,250);}
-
-    ctx.fillStyle='#FFD700'; ctx.font=`900 ${canvas.width*0.07}px Arial`;
-    ctx.fillText(topText, canvas.width/2, 90);
-    ctx.fillStyle='#fff'; ctx.font=`800 ${canvas.width*0.08}px Arial`;
-    ctx.fillText(bottomText, canvas.width/2, canvas.height-60);
-    ctx.font='700 22px Arial'; ctx.fillStyle='#FFD700';
-    ctx.fillText('NEXUS TV • OFFICIAL • PREMIUM', canvas.width/2, canvas.height-20);
-    idx++;
+    ctx.fillStyle='#FFD700'; ctx.font=`900 ${canvas.width*0.07}px Arial`; ctx.fillText(topText,canvas.width/2,90); ctx.fillStyle='#fff'; ctx.font=`800 ${canvas.width*0.08}px Arial`; ctx.fillText(bottomText,canvas.width/2,canvas.height-60); ctx.font='700 22px Arial'; ctx.fillStyle='#FFD700'; ctx.fillText('NEXUS TV • OFFICIAL • PREMIUM',canvas.width/2,canvas.height-20); idx++;
   },2000);
-
   setTimeout(()=>{clearInterval(interval); recorder.stop();}, images.length*2000);
 };
 </script>

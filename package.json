@@ -1,11 +1,11 @@
 {
-  "name": "nexustv-video-maker",
+  "name": "nexustv-studio",
   "version": "1.0.0",
-  "description": "NexusTV Official Video Maker",
+  "main": "server.js",
   "scripts": {
-    "start": "npx serve -s . -l 10000"
+    "start": "node server.js"
   },
   "dependencies": {
-    "serve": "^14.2.1"
+    "express": "^4.18.2"
   }
 }

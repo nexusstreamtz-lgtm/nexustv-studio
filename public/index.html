@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEXUSTV - Video Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">NEXUS<span>TV</span></div>
+  <div class="badge">OFFICIAL STUDIO</div>
+</header>
+
+<main>
+  <h1>Tengeneza Video ya <span>NEXUSTV</span></h1>
+  <p class="sub">Weka picha • Chagua template • Weka music • Pakua • Tuma TikTok / IG</p>
+
+  <div class="card">
+    <label>1. 📸 Weka Picha Yako</label>
+    <input type="file" id="pic" accept="image/*">
+    <div class="preview-wrap"><img id="previewImg" style="display:none"></div>
+
+    <label>2. ✍️ Jina / Kichwa cha Habari</label>
+    <input type="text" id="title" placeholder="Mf: BREAKING - DAR ES SALAAM" value="NEXUSTV BREAKING">
+
+    <label>3. 💬 Ujumbe wa Chini</label>
+    <input type="text" id="subtitle" placeholder="Mf: Follow @nexustv" value="Follow @nexustv • Like • Share">
+
+    <label>4. 🎵 Music</label>
+    <select id="musicSelect">
+      <option value="">-- Chagua Music --</option>
+      <option value="amapiano">🎹 Amapiano Beat</option>
+      <option value="bongo">🥁 Bongo Flava</option>
+      <option value="news">📰 News Intro</option>
+      <option value="gospel">🙏 Gospel</option>
+      <option value="custom">📁 Weka Music Yangu</option>
+    </select>
+    <input type="file" id="musicFile" accept="audio/*" style="display:none">
+    <audio id="audio" controls></audio>
+
+    <label>5. 🎨 Chagua Template ya NEXUSTV</label>
+    <div class="temps">
+      <button class="temp active" data-t="breaking" onclick="setT('breaking',this)">🔴<br>BREAKING</button>
+      <button class="temp" data-t="birthday" onclick="setT('birthday',this)">🎂<br>BIRTHDAY</button>
+      <button class="temp" data-t="sports" onclick="setT('sports',this)">⚽<br>SPORTS</button>
+      <button class="temp" data-t="trending" onclick="setT('trending',this)">🔥<br>TRENDING</button>
+      <button class="temp" data-t="gospel" onclick="setT('gospel',this)">🙏<br>GOSPEL</button>
+    </div>
+
+    <canvas id="c" width="1080" height="1920"></canvas>
+
+    <div class="actions">
+      <button class="rec" id="recBtn" onclick="startRec()">⏺ REC - Tengeneza Video</button>
+      <button class="stop" onclick="stopRec()">⏹ Maliza & Pakua</button>
+    </div>
+
+    <div id="result" style="display:none">
+      <video id="resultVideo" controls playsinline></video>
+      <a id="dlBtn" class="dl">⬇ PAKUA VIDEO</a>
+      <p style="text-align:center;font-size:13px;color:#aaa">Video imetengenezwa! Sasa tuma:</p>
+      <div class="share">
+        <a href="https://www.tiktok.com/upload" target="_blank" class="tiktok">🎵 Tuma TikTok</a>
+        <a href="https://www.instagram.com/" target="_blank" class="ig">📸 Tuma Instagram</a>
+        <button onclick="shareNative()" class="wa">↗ Share Popote</button>
+      </div>
+      <p style="text-align:center;font-size:11px;color:#666">TikTok/IG haziruhusu ku-upload moja kwa moja kutoka website. Pakua kwanza, kisha bonyeza Tuma, chagua video uliyopakua.</p>
+    </div>
+  </div>
+</main>
+<footer>NEXUSTV © 2026 • Official Video Studio • Made for Creators</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#05050f;color:#fff;font-family:Inter,system-ui,sans-serif}
+header{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:#0a0a1a;border-bottom:1px solid #222;position:sticky;top:0;z-index:10}
+.logo{font-size:28px;font-weight:900;letter-spacing:1px}.logo span{color:#FF0000}
+.badge{background:#FF0000;font-size:10px;padding:5px 10px;border-radius:20px;font-weight:800}
+main{max-width:480px;margin:auto;padding:16px}
+h1{font-size:28px;line-height:1.2}h1 span{color:#FF0000}
+.sub{color:#aaa;font-size:14px;margin:8px 0 16px}
+.card{background:#111122;border:1px solid #222;border-radius:20px;padding:16px}
+label{font-size:13px;font-weight:700;margin-top:14px;display:block}
+input,select{width:100%;padding:13px;margin-top:6px;border-radius:12px;border:1px solid #333;background:#000;color:#fff}
+#previewImg{width:100%;border-radius:12px;margin-top:8px}
+.temps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
+.temp{background:#222;border:2px solid transparent;padding:12px 2px;border-radius:12px;color:#fff;font-size:11px;cursor:pointer}
+.temp.active{border-color:#FF0000;background:#3a0000}
+canvas{width:100%;border-radius:16px;margin-top:14px;background:#000;border:1px solid #333}
+.actions{display:flex;gap:8px;margin-top:12px}
+.rec{flex:1;background:#FF0000;color:#fff;border:none;padding:15px;border-radius:12px;font-weight:800}
+.stop{flex:1;background:#333;color:#fff;border:none;padding:15px;border-radius:12px}
+#resultVideo{width:100%;border-radius:12px;margin-top:12px}
+.dl{display:block;background:#fff;color:#000;text-align:center;padding:14px;border-radius:12px;font-weight:900;text-decoration:none;margin:10px 0}
+.share{display:flex;gap:8px}
+.share a,.share button{flex:1;text-align:center;padding:12px;border-radius:12px;text-decoration:none;font-weight:700;font-size:13px;border:none}
+.tiktok{background:#000;color:#fff;border:1px solid #fff!important}
+.ig{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);color:#fff}
+.wa{background:#25D366;color:#fff}
+footer{text-align:center;color:#555;font-size:11px;padding:20px}
+audio{width:100%;margin-top:8px}
